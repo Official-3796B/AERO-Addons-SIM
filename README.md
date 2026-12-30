@@ -2,6 +2,10 @@
 
 A password-protected VEX autonomous route simulation and telemetry comparison workbench for macOS, Windows and Linux.
 
+## Field and developer SDKs
+
+SIM v0.2 adds a reference layout for RECF Achieve Pinnacle v4.0 and configurable generic arenas. Use the [Field SDK](https://github.com/Official-3796B/AERO-Addons-Field-SDK) to validate and import custom field geometry. The [unified Developer SDK](https://official-3796b.github.io/AERO-Addons-Developer-SDK/simulation.html) documents the required simulator companion workflow for future Depot features. Compatible authenticated companions can be added independently, without rebuilding the app. Detailed protected feature documentation is available only after unlocking.
+
 ## Download
 
 Use the [latest release](https://github.com/Official-3796B/AERO-Addons-SIM/releases/latest) for your platform. The release contains the compiled program and authenticated encrypted runtime, not the source. The detailed user guide is available after unlocking the app.
