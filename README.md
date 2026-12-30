@@ -1,0 +1,17 @@
+# AERO Addons SIM
+
+A password-protected VEX autonomous route simulation and telemetry comparison workbench for macOS, Windows and Linux.
+
+## Download
+
+Use the [latest release](https://github.com/Official-3796B/AERO-Addons-SIM/releases/latest) for your platform. The release contains the compiled program and authenticated encrypted runtime, not the source. The detailed user guide is available after unlocking the app.
+
+- macOS (Apple silicon): extract the ZIP, then move AERO Addons SIM.app to Applications. The application is ad-hoc signed, not Apple-notarized.
+- Windows x64: extract the ZIP, then launch AERO-Addons-SIM.exe.
+- Linux x64: unpack the tar.gz, then launch AERO-Addons-SIM from that folder in a terminal.
+
+Enter the team passphrase at the authorized unlock prompts. Verify the downloaded archive with the release's SHA256SUMS.txt. Use the published binaries only from this repository.
+
+AERO Addons SIM compares simulated and recorded onboard-pose estimates, not external physical ground truth. It is a supervised practice tool, not a full V5 firmware emulator. It never runs or uploads robot firmware. Every candidate modification needs real, supervised validation; follow the applicable competition's student-centered and AI rules.
+
+Project credit: Bird’s Aren’t Real (RECF Team 3796B), core contributors Offbrand_Window and SilentZ870. Independent project; not endorsed by VEX, RECF, PROS, or LemLib.
