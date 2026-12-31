@@ -16,7 +16,7 @@ Use the [latest release](https://github.com/Official-3796B/AERO-Addons-SIM/relea
 - Windows x64: extract the ZIP, then launch AERO-Addons-SIM.exe.
 - Linux x64: unpack the tar.gz, then launch AERO-Addons-SIM from that folder in a terminal.
 
-Enter the team passphrase at the authorized unlock prompts. Verify the downloaded archive with the release's SHA256SUMS.txt. Use the published binaries only from this repository.
+Enter the team passphrase at the authorized unlock prompts. On supported Macs, v0.4.1 adds optional Touch ID or Mac login-password unlock after a successful team-passphrase sign-in. Only a device-bound encrypted credential is remembered; direct team-password entry remains available. Windows and Linux use the existing unlock flow. Verify the downloaded archive with the release's SHA256SUMS.txt. Use the published binaries only from this repository.
 
 AERO Addons SIM compares simulated and recorded onboard-pose estimates, not external physical ground truth. It is a supervised practice tool, not a full V5 firmware emulator. It never runs or uploads robot firmware. Every candidate modification needs real, supervised validation; follow the applicable competition's student-centered and AI rules.
 
