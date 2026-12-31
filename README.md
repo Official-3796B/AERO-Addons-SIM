@@ -2,9 +2,11 @@
 
 A password-protected VEX autonomous route simulation and telemetry comparison workbench for macOS, Windows and Linux.
 
-## Field and developer SDKs
+## Robot Rig and SDKs
 
-SIM v0.2 adds a reference layout for RECF Achieve Pinnacle v4.0 and configurable generic arenas. Use the [Field SDK](https://github.com/Official-3796B/AERO-Addons-Field-SDK) to validate and import custom field geometry. The [unified Developer SDK](https://official-3796b.github.io/AERO-Addons-Developer-SDK/simulation.html) documents the required simulator companion workflow for future Depot features. Compatible authenticated companions can be added independently, without rebuilding the app. Detailed protected feature documentation is available only after unlocking.
+SIM v0.4 brings a unified device registry, dedicated chassis and localization configuration, optional add-on settings, and a five-file editable C++ workspace. Profile Lab explains timed trajectory planning separately from full autonomous tests and recorded-run comparison. The [Robot Rig SDK guide](https://official-3796b.github.io/AERO-Addons-Developer-SDK/robot-rig.html) explains the authenticated, declarative configuration and localization provider contract.
+
+SIM includes a reference layout for RECF Achieve Pinnacle v4.0 and configurable generic arenas. Use the [Field SDK](https://github.com/Official-3796B/AERO-Addons-Field-SDK) to validate and import custom field geometry. The [unified Developer SDK](https://official-3796b.github.io/AERO-Addons-Developer-SDK/simulation.html) documents the required simulator companion workflow for future Depot features. Compatible authenticated companions can be added independently, without rebuilding the app. Detailed protected feature documentation is available only after unlocking.
 
 ## Download
 
