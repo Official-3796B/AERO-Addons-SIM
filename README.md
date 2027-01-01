@@ -18,6 +18,12 @@ SIM v0.5.0 expands the built-in RECF Achieve Pinnacle v4.0 practice field with r
 
 Create your own fixed or movable field objects using the [Field SDK v1.1.0](https://github.com/Official-3796B/AERO-Addons-Field-SDK/releases/tag/v1.1.0). Schema 1 remains backwards compatible: omitted physics leaves solid elements fixed; optional appearance changes their rendering. Physics is a deterministic top-down approximation of planar collisions, not a full 3D rigid-body or match-scoring simulator. It does not model lifting, grasping, stacking, falling or pin scoring, and field dimensions and object behavior must be checked against real hardware before relying on a practice run.
 
+## CAD artwork and editable hitboxes
+
+SIM v0.5.1 supports embedded PNG field artwork and separate static compound hitboxes. Use the [Field SDK v1.2.0](https://github.com/Official-3796B/AERO-Addons-Field-SDK/releases/tag/v1.2.0) offline field editor to calibrate an orthographic CAD export, draw and rotate collision rectangles, and export a self-contained `.aerofield.json`. Import it in SIM and turn on the contact and range hitbox overlay to verify alignment. Artwork never determines physical geometry automatically.
+
+The bundled Pinnacle practice field now separates decorative loader frames from centered fixed pin-and-cup targets. These targets represent a loaded/restocked practice fixture, not the official starting configuration. Existing saved fields remain pinned, and the earlier dynamic layout remains a legacy preset. Planar shape approximations do not model gripping or scoring.
+
 ## Download
 
 Use the [latest release](https://github.com/Official-3796B/AERO-Addons-SIM/releases/latest) for your platform. The release contains the compiled program and authenticated encrypted runtime, not the source. The detailed user guide is available after unlocking the app.
