@@ -8,9 +8,15 @@ SIM v0.4 brings a unified device registry, dedicated chassis and localization co
 
 SIM includes a reference layout for RECF Achieve Pinnacle v4.0 and configurable generic arenas. Use the [Field SDK](https://github.com/Official-3796B/AERO-Addons-Field-SDK) to validate and import custom field geometry. The [unified Developer SDK](https://official-3796b.github.io/AERO-Addons-Developer-SDK/simulation.html) documents the required simulator companion workflow for future Depot features. Compatible authenticated companions can be added independently, without rebuilding the app. Detailed protected feature documentation is available only after unlocking.
 
-## Practice clamp and code editing
+## Code editor and project menus
 
-SIM v0.4.2 adds an optional simulated one-pin clamp fixture driven by a configured virtual digital output, with playback of jaw state and virtual pickup/delivery counters. It also adds local C++ syntax highlighting, editor themes and completion suggestions. Practice results are modeled, not physical scoring or robot-validation evidence.
+SIM includes local C++ syntax highlighting, editor themes and completion suggestions. v0.4.3 fixes project file selection and editor refresh and organizes secondary commands into macOS menus or compact portable tool groups. Claw and other pneumatic commands use normal virtual ADI digital outputs; there is no separate simulated pin-transfer fixture. Existing project code remains supported. Practice results are modeled, not physical scoring or robot-validation evidence.
+
+## Field appearance and object physics
+
+SIM v0.5.0 expands the built-in RECF Achieve Pinnacle v4.0 practice field with richer goal, pin, cup, loader and surface visuals. Solid objects can be fixed or movable: the robot can push loose pins and cups, fixed field structures block motion, and simulated distance sensors observe the current object positions. Playback shows the movement of field pieces as well as the robot. Older saved projects keep their embedded field and recorded runs; the previous static Pinnacle layout is also available for compatibility.
+
+Create your own fixed or movable field objects using the [Field SDK v1.1.0](https://github.com/Official-3796B/AERO-Addons-Field-SDK/releases/tag/v1.1.0). Schema 1 remains backwards compatible: omitted physics leaves solid elements fixed; optional appearance changes their rendering. Physics is a deterministic top-down approximation of planar collisions, not a full 3D rigid-body or match-scoring simulator. It does not model lifting, grasping, stacking, falling or pin scoring, and field dimensions and object behavior must be checked against real hardware before relying on a practice run.
 
 ## Download
 
