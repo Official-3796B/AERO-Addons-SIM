@@ -30,6 +30,12 @@ SIM v0.5.2 adds a robot footprint editor to Robot Rig. Import a top-down orthogr
 
 This is a calibrated 2D approximation, not automated native CAD reconstruction, articulated 3D geometry, or physical scoring verification. Use the contact overlay to inspect alignment and confirm geometry on the actual robot before practice.
 
+## Contact response, editor diagnostics and field coordinates
+
+SIM v0.6.0 improves planar collision response. A blocked chassis can keep attempting its commanded motion; a glancing impact may slide or pivot, and movable objects respond to their mass, friction and contact geometry. The simulator distinguishes motor shaft motion from achieved chassis motion and includes achieved lateral movement in modeled tracking sensors. Ordinary C++ exit conditions and motion timeouts still apply. This is a bounded top-down practice model, not a physical collision or scoring certificate.
+
+The editor now runs debounced, syntax-only C++ diagnostics in the existing authenticated isolated compiler. Errors and warnings are marked in red and yellow, including across editable source and header files, with explanations and source navigation. A missing compiler or locked/unverified dependencies is reported as unavailable. Syntax checks do not link or execute the autonomous routine; use Compile & Run C++ for a complete simulation. On Windows and Linux, this requires an available supported isolated toolchain. Hover over the field to see the corresponding X/Y coordinates in inches, using the field center as origin.
+
 ## Download
 
 Use the [latest release](https://github.com/Official-3796B/AERO-Addons-SIM/releases/latest) for your platform. The release contains the compiled program and authenticated encrypted runtime, not the source. The detailed user guide is available after unlocking the app.
