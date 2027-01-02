@@ -36,6 +36,10 @@ SIM v0.6.0 improves planar collision response. A blocked chassis can keep attemp
 
 The editor now runs debounced, syntax-only C++ diagnostics in the existing authenticated isolated compiler. Errors and warnings are marked in red and yellow, including across editable source and header files, with explanations and source navigation. A missing compiler or locked/unverified dependencies is reported as unavailable. Syntax checks do not link or execute the autonomous routine; use Compile & Run C++ for a complete simulation. On Windows and Linux, this requires an available supported isolated toolchain. Hover over the field to see the corresponding X/Y coordinates in inches, using the field center as origin.
 
+## Collision performance
+
+SIM v0.6.1 uses conservative spatial filtering and meters actual collision work instead of repeatedly charging unrelated field geometry. Detailed robot footprints and longer motions can run without prematurely reaching the work limit, while the same collision response, simulation time step and safety cap remain intact. Existing projects do not need to be simplified or converted.
+
 ## Download
 
 Use the [latest release](https://github.com/Official-3796B/AERO-Addons-SIM/releases/latest) for your platform. The release contains the compiled program and authenticated encrypted runtime, not the source. The detailed user guide is available after unlocking the app.
