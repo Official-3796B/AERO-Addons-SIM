@@ -24,6 +24,12 @@ SIM v0.5.1 supports embedded PNG field artwork and separate static compound hitb
 
 The bundled Pinnacle practice field now separates decorative loader frames from centered fixed pin-and-cup targets. These targets represent a loaded/restocked practice fixture, not the official starting configuration. Existing saved fields remain pinned, and the earlier dynamic layout remains a legacy preset. Planar shape approximations do not model gripping or scoring.
 
+## Custom robot footprint and artwork
+
+SIM v0.5.2 adds a robot footprint editor to Robot Rig. Import a top-down orthographic CAD export or PNG image, calibrate the robot’s dimensions in inches, then draw and rotate up to 16 rectangular hitboxes around its rigid geometry. The image is visual only; the configured rectangles determine planar collision and pushing in guarded and native simulation. The editor is available on macOS and the portable workbench, and the artwork and collision geometry are stored with the project. Existing saves without custom hitboxes retain the rectangular chassis model.
+
+This is a calibrated 2D approximation, not automated native CAD reconstruction, articulated 3D geometry, or physical scoring verification. Use the contact overlay to inspect alignment and confirm geometry on the actual robot before practice.
+
 ## Download
 
 Use the [latest release](https://github.com/Official-3796B/AERO-Addons-SIM/releases/latest) for your platform. The release contains the compiled program and authenticated encrypted runtime, not the source. The detailed user guide is available after unlocking the app.
